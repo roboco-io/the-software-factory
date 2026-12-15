@@ -1085,3 +1085,7 @@ S157~S165추가·기존156개출처ID/확인일/revision보존·옛고정URL은�
 ## 2026-11-10 공통 헤더 상단 링크 배포 완료
 
 상단링크관련6개파일을249cf63으로커밋·origin/main푸시했고Pages [42776774725](https://github.com/roboco-io/the-software-factory/actions/runs/42776774725)의build/deploy/notify-forum모두성공확인. [공개9응답확인](planning/reviews/2026-11-10-top-links-deployment.json)에서7페이지의4링크/새탭/rel과검색metadata/언어파일확인. [공개8개화면확인](planning/reviews/2026-11-10-top-links-deployment-browser.json)에서320/1440px·밝은/어두운테마·홈/3장의링크/제목/포커스/본문/모바일목차배치확인. 대시보드는사용자지정factory-test-app주소그대로다. 외부프로젝트작업은수행하지않았다. 별도데모점검자료는이번커밋에서제외해작업트리에보존했고원본해시일치를확인했다. 최종확인기록과STATUS의이배포기록만후속커밋/푸시하며웹추가변경없음.
+
+## 2026-12-13 형식 검증 하네스 초고
+
+[12장과 데모 해설 작업 기록](planning/sessions/2026-12-13-formal-verification.md) · [실험과 범위](planning/reviews/2026-12-13-demo-examples-stop-merge.md). 사용자 요청으로 중지·병합의 형식 검증을 추가했다. S166~S168 공개 기반과 미공개 로컬 재생 검사를 구분했다. 원본 14경로 통과, 변형의 응답 오류 1개를 5경로에서 검출했다. 프로젝트 검사·웹 빌드·링크·두 화면 폭 확인 완료. 저자 검토 대기. 데모 명세 공개 시 고정 링크와 재현 결과를 대조한다. 미커밋·미배포.

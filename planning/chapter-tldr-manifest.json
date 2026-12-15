@@ -80,10 +80,10 @@
     },
     "ch12": {
       "path": "manuscript/chapters/ch12.md",
-      "body_sha256": "fae32bbd92fee5a08b15b3c0fc1d751552f373baf96463ebf3cfe2cae70d09e2",
-      "tldr_sha256": "7f5dd6d9a68ee3c8868aaf566087abfe945960bf57aaba9b3ad21e8c01c4f1ac",
-      "reviewed_on": "2026-11-09",
-      "reason": "새 판본의 본문 사례와 기존 논증·요약을 대조했다. 리뉴얼 플랫폼과 관리 대상 Conveyor, 현재 구현·과거 실행·책의 제안을 구분한다. 데모 구현은 바뀌었으나 장 고유의 정책/복구/책임/권한/측정 원리를 담은 기존 요약은 유효해 그대로 유지한다."
+      "body_sha256": "848f8ee938488ef01cb1af1f2e864ede572e0ee6708dd5b07eb6cb7a18839218",
+      "tldr_sha256": "57313014e1c7924a8b89a9673a32c6add07b8d930cd32e2c813bd7790b5e8e5f",
+      "reviewed_on": "2026-12-13",
+      "reason": "12장 전체 대조. 중지 권한의 시간 경계와 형식 검증 하네스의 모델 검사·구현 재생, 안전성과 진행 조건의 차이를 추가했다."
     },
     "ch13": {
       "path": "manuscript/chapters/ch13.md",

@@ -1,0 +1,79 @@
+{
+  "checked_on": "2026-12-13",
+  "repository": "roboco-io/the-software-factory-demo",
+  "main_at_review": "144b8b14992b2db9e6e2a6bd1316018402b6efcc",
+  "base_revision": "2c7ea71f8fa4070fa91ab2e5a0a032f9294999ad",
+  "public": [
+    {
+      "path": "docs/operations.md",
+      "url": "https://github.com/roboco-io/the-software-factory-demo/blob/2c7ea71f8fa4070fa91ab2e5a0a032f9294999ad/docs/operations.md",
+      "sha256": "5ab66b47012cf35d61b2ba9195a1c6694af676f3f2f92adcdbd5a4baf84d4074"
+    },
+    {
+      "path": "apps/control/src/run-machine.ts",
+      "url": "https://github.com/roboco-io/the-software-factory-demo/blob/2c7ea71f8fa4070fa91ab2e5a0a032f9294999ad/apps/control/src/run-machine.ts",
+      "sha256": "0a68b43575a63948297900c370b9aea1568b75c41576f110dfb5a0be5505b122"
+    },
+    {
+      "path": "apps/control/src/testing/machine-harness.ts",
+      "url": "https://github.com/roboco-io/the-software-factory-demo/blob/2c7ea71f8fa4070fa91ab2e5a0a032f9294999ad/apps/control/src/testing/machine-harness.ts",
+      "sha256": "b461475ff69c355ab2b69629e922e87ec15a63f8a71dc42e56df72a95f4fcf14"
+    }
+  ],
+  "unpublished": [
+    {
+      "path": "apps/control/formal/README.md",
+      "sha256": "4bfe32ef3746286e1b10ade64c8bb7e79cc2b87126dc869f0df5c012e4983365"
+    },
+    {
+      "path": "apps/control/formal/StopMerge.tla",
+      "sha256": "81f07ed35cc64dc27391f6214003e1a1d5f20c32cda30aa4b87225563f9768ac"
+    },
+    {
+      "path": "apps/control/formal/StopMerge.cfg",
+      "sha256": "7688c640e85559b744711f4e9e86811e555fe932b0fab6b2ff6a35c9c4ff272b"
+    },
+    {
+      "path": "apps/control/formal/traces.json",
+      "sha256": "f36eb72d0e21567a8ea6140a00552f0f530629c1c6c88012b82f8190224e426a"
+    },
+    {
+      "path": "apps/control/formal/verify.mjs",
+      "sha256": "eccfbdadbcb434c942b1414d78301a83e422d5389ccc9599e8472a0496dfea9e"
+    },
+    {
+      "path": "apps/control/src/run-machine-formal.test.ts",
+      "sha256": "e9d4e7bd0cb5664296ee9684a47fd7b834700a5831e7995b11fb7070b58fc32c"
+    },
+    {
+      "path": "package.json",
+      "sha256": "93ce3e20321a6c47aea8d9d5762a51cde50f05801fd822d53d367a55589a50d8"
+    }
+  ],
+  "editorial_skill_sha256": "422f02e99ac021b94c87803d4b8b562eb7962691081859f126c8f6b1fb3578d3",
+  "book_base": "330816a",
+  "manuscripts": [
+    {
+      "path": "manuscript/chapters/ch12.md",
+      "before": "8cc6dcc550c455c08643d3484dcfb2a9e7e24aa413c678801838ae50a9775103",
+      "after": "a826e5adecb43f426655416d2417fedeb94602a5b9916f30492833ac89697318"
+    },
+    {
+      "path": "manuscript/demo/policy-and-gate.md",
+      "before": "524fa2ee90ea4c6a2ba4d7fef792e16685f00f4571dbc4921968f778cfb5bcea",
+      "after": "3efce70f1a9b48b862bb76da199cec7a89e8179ba237976dc7470e523d425bda"
+    }
+  ],
+  "results": {
+    "distinct_states": 20,
+    "generated": 34,
+    "replayed": 14,
+    "original_passed": 126,
+    "mutant_passed": 121,
+    "mutant_failed": 5,
+    "counterexample": [
+      "accept",
+      "merge"
+    ]
+  }
+}

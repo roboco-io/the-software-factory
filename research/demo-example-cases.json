@@ -159,7 +159,19 @@
           "scope": "관련 정의·함수·문서 절 대조; 실행 검증 아님"
         }
       ],
-      "limit": "현재 정적 구조의 설명. 공개 입력 체험/사업 목표/자기개선/실서비스 전체 검증 아님."
+      "limit": "현재 정적 구조의 설명. 공개 입력 체험/사업 목표/자기개선/실서비스 전체 검증 아님.",
+      "supplement": {
+        "checked_on": "2026-12-13",
+        "source_ids": [
+          "S166",
+          "S167",
+          "S168"
+        ],
+        "base_revision": "2c7ea71f8fa4070fa91ab2e5a0a032f9294999ad",
+        "chapter": "ch12",
+        "level": "공개 기반 + 미공개 로컬 실험. 기존 공통 판본 유지.",
+        "manifest": "planning/reviews/2026-12-13-demo-examples-stop-merge.json"
+      }
     },
     {
       "id": "evidence",

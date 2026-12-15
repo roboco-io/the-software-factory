@@ -6308,6 +6308,74 @@
         "scope": "짧은 자체 해설·판단 질문·고정 원문 링크. 코드/문서 전문·제3자 도표 복제 없음. 파일별 중복 사실과 누적 요약 범위를 검토.",
         "permission_basis": "저자의 리뉴얼 자료 확인 및 책 반영 요청에 따른 자체 요약. 새 판본에 LICENSE 파일이 확인되지 않아 이전 Apache-2.0 허락을 승계하지 않음. 일반 출처별 요약 상한 범위로 제한."
       }
+    },
+    {
+      "id": "S166",
+      "title": "Software Factory — 실행 중지와 병합 시도",
+      "url": "https://github.com/roboco-io/the-software-factory-demo/blob/2c7ea71f8fa4070fa91ab2e5a0a032f9294999ad/apps/control/src/run-machine.ts",
+      "author": "ROBOCO / the-software-factory-demo contributors",
+      "published_on": null,
+      "checked_on": "2026-12-13",
+      "verification_scope": "운영 문서와 RunMachine의 중지 수락·재확인, 병합 시도 저장과 호출 순서.",
+      "use": "중지 요청 시점에 따른 권한",
+      "limit": "고정 판본의 동작 조건. 실제 외부 병합과 배포는 확인하지 않았다.",
+      "usage_review": {
+        "checked_on": "2026-12-13",
+        "files": [
+          "manuscript/chapters/ch12.md",
+          "manuscript/demo/policy-and-gate.md"
+        ],
+        "note": "직접 인용 없음. 원문별 의역 200단어 이내. 실험 수치는 직접 실행 기록."
+      },
+      "revision": "2c7ea71f8fa4070fa91ab2e5a0a032f9294999ad",
+      "revision_committed_on": "2026-11-21T11:30:09Z",
+      "record": "planning/reviews/2026-12-13-demo-examples-stop-merge.json",
+      "supporting_urls": [
+        "https://github.com/roboco-io/the-software-factory-demo/blob/2c7ea71f8fa4070fa91ab2e5a0a032f9294999ad/docs/operations.md"
+      ]
+    },
+    {
+      "id": "S167",
+      "title": "Software Factory — 실행 제어 시험 환경과 로컬 중지·병합 실험",
+      "url": "https://github.com/roboco-io/the-software-factory-demo/blob/2c7ea71f8fa4070fa91ab2e5a0a032f9294999ad/apps/control/src/testing/machine-harness.ts",
+      "author": "ROBOCO / 데모 시험 환경 및 이 책의 로컬 대조 실험",
+      "published_on": null,
+      "checked_on": "2026-12-13",
+      "verification_scope": "링크는 공개 시험 환경이다. 여기에 미공개 명세와 재생 검사를 더해 로컬에서 원본과 의도적으로 바꾼 사본을 비교했다.",
+      "use": "로컬 명세 검사·경로 재생·결함 주입 실험",
+      "limit": "공개 링크에 명세·재생 검사는 없다. 한정된 상태 탐색과 모의 외부 호출로 운영 환경 전체의 정확성을 보장하지 않는다.",
+      "usage_review": {
+        "checked_on": "2026-12-13",
+        "files": [
+          "manuscript/chapters/ch12.md",
+          "manuscript/demo/policy-and-gate.md"
+        ],
+        "note": "직접 인용 없음. 원문별 의역 200단어 이내. 실험 수치는 직접 실행 기록."
+      },
+      "revision": "2c7ea71f8fa4070fa91ab2e5a0a032f9294999ad",
+      "revision_committed_on": "2026-11-21T11:30:09Z",
+      "record": "planning/reviews/2026-12-13-demo-examples-stop-merge.json",
+      "supporting_urls": [
+        "https://github.com/roboco-io/the-software-factory-demo/blob/2c7ea71f8fa4070fa91ab2e5a0a032f9294999ad/apps/control/src/run-machine.ts"
+      ]
+    },
+    {
+      "id": "S168",
+      "title": "TLA+ Tools",
+      "url": "https://lamport.azurewebsites.net/tla/tools.html",
+      "author": "Leslie Lamport",
+      "published_on": null,
+      "checked_on": "2026-12-13",
+      "verification_scope": "TLC Model Checker 항목의 용도와 검사 대상. 원문 최종 수정일은 2022-03-18이다.",
+      "use": "TLA+ 명세와 TLC의 관계",
+      "limit": "도구 소개로 데모의 실행 결과나 적용 효과를 입증하지 않는다.",
+      "usage_review": {
+        "checked_on": "2026-12-13",
+        "files": [
+          "manuscript/demo/policy-and-gate.md"
+        ],
+        "note": "직접 인용 없음. 원문별 의역 200단어 이내. 실험 수치는 직접 실행 기록."
+      }
     }
   ],
   "source_aliases": {

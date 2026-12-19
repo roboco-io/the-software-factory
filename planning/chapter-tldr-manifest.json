@@ -3,10 +3,10 @@
   "chapters": {
     "ch01": {
       "path": "manuscript/chapters/ch01.md",
-      "body_sha256": "62fd7c58b329e62a38ce2a47aa486c9f1fbc8d60f1eff9918157bdb2dfa86f8f",
-      "tldr_sha256": "5565702dcf43b9ea030f9e9aefc9df42ac63a94d3e0d5c7517b04ba404f639d2",
-      "reviewed_on": "2026-11-09",
-      "reason": "새 판본의 본문 사례와 기존 논증·요약을 대조했다. 리뉴얼 플랫폼과 관리 대상 Conveyor, 현재 구현·과거 실행·책의 제안을 구분한다. 관련 내용 항목을 갱신해 현재 증거와 범위에 맞췄다."
+      "body_sha256": "1b146a1cdd58bc55860ba75bf88215d41c14001100f87d76793c2777679f7a64",
+      "tldr_sha256": "8d2446986a51bdfb9b78d0c52484761ea833e9b8d98d45e8e6f734544447d15c",
+      "reviewed_on": "2026-12-19",
+      "reason": "공개 패치 분석의 자동화는 GTIG의 관찰이다. 보호와 검증을 병행해 대기를 줄이는 것은 책이 제안하는 대응 원리다."
     },
     "ch02": {
       "path": "manuscript/chapters/ch02.md",
@@ -59,10 +59,10 @@
     },
     "ch09": {
       "path": "manuscript/chapters/ch09.md",
-      "body_sha256": "7d28b3e039b55762ccdf2de5644e768da78c110c014e5e55017037f2eb83db16",
-      "tldr_sha256": "5af363ee861d59fef9a91a97349100abfcf2954c86575194da051e96fb5bcbe9",
-      "reviewed_on": "2026-11-09",
-      "reason": "새 판본의 본문 사례와 기존 논증·요약을 대조했다. 리뉴얼 플랫폼과 관리 대상 Conveyor, 현재 구현·과거 실행·책의 제안을 구분한다. 데모 구현은 바뀌었으나 장 고유의 정책/복구/책임/권한/측정 원리를 담은 기존 요약은 유효해 그대로 유지한다."
+      "body_sha256": "de67788c78e579689c57b9e36708d83c54e8885d3851c7155a452c14f48c884c",
+      "tldr_sha256": "f750b4834d85642d0e4952ae97926827ebd80985f69622390e89699bea431da3",
+      "reviewed_on": "2026-12-19",
+      "reason": "설명용 포털에서 제품 팀이 유지할 기능을 정하고 하네스가 환경 변경 뒤에도 보호 효과를 다시 확인하도록 제안한다."
     },
     "ch10": {
       "path": "manuscript/chapters/ch10.md",
@@ -80,10 +80,10 @@
     },
     "ch12": {
       "path": "manuscript/chapters/ch12.md",
-      "body_sha256": "848f8ee938488ef01cb1af1f2e864ede572e0ee6708dd5b07eb6cb7a18839218",
-      "tldr_sha256": "57313014e1c7924a8b89a9673a32c6add07b8d930cd32e2c813bd7790b5e8e5f",
-      "reviewed_on": "2026-12-13",
-      "reason": "12장 전체 대조. 중지 권한의 시간 경계와 형식 검증 하네스의 모델 검사·구현 재생, 안전성과 진행 조건의 차이를 추가했다."
+      "body_sha256": "8c5c5e8f0221a9d0caac75bce20170abf390451e2ff6746ec0b93243d1ed30f4",
+      "tldr_sha256": "e97d71b58c234069ba239b36af13d27a8403e003cd1c84f1569ee35f2c05ff4f",
+      "reviewed_on": "2026-12-19",
+      "reason": "제한과 재개 권한을 나누고 오래된 성공 통지를 받는 순서를 형식 검증 대상으로 제안한다. 실제 실행한 중지·병합 실험과 구분한다."
     },
     "ch13": {
       "path": "manuscript/chapters/ch13.md",
@@ -115,24 +115,24 @@
     },
     "ch17": {
       "path": "manuscript/chapters/ch17.md",
-      "body_sha256": "4d5444b0b9f199b96436f91b08b081bb3a1a3ccf5d6bc1c05c0ae0eaccaa10bc",
-      "tldr_sha256": "ae6a3a64f01a68bfa666f389341117facfc4f1284569bb7bdb7e154316a1fdfb",
-      "reviewed_on": "2026-11-09",
-      "reason": "새 판본의 본문 사례와 기존 논증·요약을 대조했다. 리뉴얼 플랫폼과 관리 대상 Conveyor, 현재 구현·과거 실행·책의 제안을 구분한다. 데모 구현은 바뀌었으나 장 고유의 정책/복구/책임/권한/측정 원리를 담은 기존 요약은 유효해 그대로 유지한다."
+      "body_sha256": "618f1aa8c83bd2a31808783c0bf8b08b6a2f760a852797642406a6cc5b7c1cde",
+      "tldr_sha256": "1e07b0ce66330745a194a0894745b1dd0c578ee9bd4574bcdb5393c5e903bd18",
+      "reviewed_on": "2026-12-19",
+      "reason": "같은 기점에서 첫 보호와 근본 수정까지의 시간을 따로 재고 기능 중단 비용과 미해결 위험을 함께 평가한다."
     },
     "ch18": {
       "path": "manuscript/chapters/ch18.md",
-      "body_sha256": "dc1914911bbadede1615ff916d93575ccaad166b53d16efbcee33800a36a89e9",
-      "tldr_sha256": "d77ae676f199bd5f9aafa733631e14539d86fd3e7652279b44154f3bcaf5ccdf",
-      "reviewed_on": "2026-10-27",
-      "reason": "18장 본문의 개념·작동 관계·적용 조건과 예외를 내용 순서로 7개 요점에 정리했다. 기존 세 분류를 단순 분할하지 않고 본문의 논증을 재구성했다. 같은 대화에서 완독한 판본과 현재 본문의 일치/변경을 대조하고, 최근 보강한 검증·정책·자산 관리도 포함했다. 새 사실·보장·통계를 넣지 않았다."
+      "body_sha256": "84091f30db2b2f0add612800b6ac003b7fbd8c0c569b3294bbdb657ef37c84a4",
+      "tldr_sha256": "0fb28ef7923c91d7b2fdd32003e7ea7f793729e859cca782731dd15c5ac8f549",
+      "reviewed_on": "2026-12-19",
+      "reason": "현행 긴급 대응 능력을 포함한 비교 시험으로 팩토리의 추가 가치와 권한 재배치의 효과를 구분한다."
     },
     "ch19": {
       "path": "manuscript/chapters/ch19.md",
-      "body_sha256": "d6420465662e0edc1668c47cdb48afe7d414b72729696fad953b3731397d3c8a",
-      "tldr_sha256": "e10e1d29cf6e24fa5ed965c4b05151f983e1f26570014884b783badd014e30ac",
-      "reviewed_on": "2026-11-09",
-      "reason": "새 판본의 본문 사례와 기존 논증·요약을 대조했다. 리뉴얼 플랫폼과 관리 대상 Conveyor, 현재 구현·과거 실행·책의 제안을 구분한다. 관련 내용 항목을 갱신해 현재 증거와 범위에 맞췄다."
+      "body_sha256": "646a940abf5c4ac50494329e5ebaa748b6a916aaf0922bc43e51d6f07f59d758",
+      "tldr_sha256": "c69c3e6467ba7df696eaf68e1e40afbe66b43d1a43b5bcf59a363d9f9158a1ed",
+      "reviewed_on": "2026-12-19",
+      "reason": "보호 범위 누락과 집행 실패를 구분하고 경로 추가 순서를 바꾸어 회귀와 오탐을 확인하도록 제안한다."
     },
     "ch20": {
       "path": "manuscript/chapters/ch20.md",

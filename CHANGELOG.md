@@ -2,6 +2,10 @@
 
 책을 다시 읽거나 활용할 때 알아둘 중요한 변화를 기록합니다.
 
+## 2026-12-19 · 공격자의 속도와 보안 대응
+
+- **공격자의 속도에 맞서려면 어떤 대기를 줄여야 할까요?** [1장](https://factory.roboco.io/book/ch01/)과 [18장](https://factory.roboco.io/book/ch18/)에서 소프트웨어 팩토리가 기존 긴급 대응 절차에 더할 가치를 살펴봅니다. [9장](https://factory.roboco.io/book/ch09/)과 [12장](https://factory.roboco.io/book/ch12/)은 고객 포털의 업로드를 제한하고 다시 열 조건을, [17장](https://factory.roboco.io/book/ch17/)과 [19장](https://factory.roboco.io/book/ch19/)은 첫 보호와 근본 수정까지의 시간을 측정하고 보호 범위의 누락을 고치는 방법을 설명합니다.
+
 ## 2026-12-15 · 형식 검증 하네스
 
 - **중지 요청을 받아들인 뒤에도 병합이 일어날 수 있는지 확인하는 방법을 추가했습니다.** [12장](https://factory.roboco.io/book/ch12/)은 업무 규칙을 형식 검증 하네스에 넣고 검사 결과로 반영 여부를 판단하는 과정을 설명합니다. [데모 해설](https://factory.roboco.io/demo/policy-and-gate/)에서는 중지 시점에 따른 응답과 로컬 실험에서 발견한 오류를 살펴볼 수 있습니다.

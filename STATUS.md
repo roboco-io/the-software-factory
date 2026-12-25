@@ -1103,3 +1103,15 @@ S169 로보코 글의 포털은 설명 예시다. S170 GTIG 요약에서 패치 
 ## 2026-12-19 보안 대응 원고 공개
 
 출처·기획 37a4688과 여섯 장의 원고·요약 b871a0e를 origin/main에 푸시했다. [Pages 실행](https://github.com/roboco-io/the-software-factory/actions/runs/50417017515)에서 빌드, 데스크톱·모바일 독서 검사, 배포와 포럼 동기화 작업이 성공했다. 공개 1·9·12·17·18·19장의 추가 문구와 TL;DR 전 항목, S169·S170의 원문 링크를 대조했다. 공개 확인일로 CHANGELOG.md를 갱신한다. 별도 11월 점검 자료는 제외했다. 푸시 때 GitHub가 기본 브랜치 의존성 경고 20건(심각 1건)을 표시했다. 의존성 영향 검토·수정은 이번 원고 배포 범위 밖이다.
+
+## 2026-12-26 웹 의존성 경고 수정
+
+website/package.json과 package-lock.json에서 Astro 7.5.3, Vite 8.4.6 등으로 갱신했다. 초기 GitHub Dependabot 열린 경고 23건의 패키지별 취약 버전 범위를 최종 잠금 파일과 대조해 일치 0건을 확인했다. npm audit은 초기 18개 패키지에서 0개로 줄었다. 두 집계 단위는 다르다.
+
+Cheerio의 간접 의존성 domutils만 강제 갱신하자 기존 선택기와 호환되지 않아 빌드 후 검사가 실패했다. website/scripts/check-output.mjs에서 parse5로 페이지별 링크와 ID를 한 번씩 수집하도록 바꾸고 website/tests/check-output.test.mjs에 인코딩된 앵커, 끊긴 링크·앵커, 내부 경로 검출을 추가했다. SVGO의 css-select와 css-what, postcss-selector-parser에 수정 버전을 지정했다. 상위 의존성이 수정 버전을 지원하면 강제 지정 제거를 재검토한다.
+
+Node 24에서 npm ci, npm ls, 프로젝트 구조, Python 10개, 웹 단위 38개, Astro 진단, 빌드·56페이지 링크 검사, SVG 스타일 처리 확인. Chrome 독서 검사 35개 통과, 모바일 전용 1개는 데스크톱에서 제외. Node 26 별도 폴더에서 설치 스크립트를 제외한 npm ci도 통과했다. 원고·독서 기능 변경이 없어 독자용 변경 기록은 유지한다. 로컬 수정 기준이며 기본 브랜치에 반영한 후 GitHub 경고와 배포를 다시 확인한다.
+
+## 2026-12-26 웹 의존성 수정 배포 완료
+
+f22ca49를 origin/main에 푸시했다. [Pages 실행](https://github.com/roboco-io/the-software-factory/actions/runs/51850382790)의 빌드·배포·포럼 동기화 작업 성공. 공개 홈·1장·12장·데모 정책 해설·출처·체인지 로그에서 Astro 7.5.3을 확인했다. GitHub Dependabot API에서 열린 경고 23건이 0건으로 줄었고 전체 이력 25건이 fixed 상태임을 확인했다. npm audit 0건은 검사 시점에 알려진 의존성 취약점 기준이다. 별도 11월 점검 기록은 제외했다.
